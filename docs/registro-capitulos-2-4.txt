@@ -1,0 +1,53 @@
+TRABAJO PRACTICO SO1 — REGISTRO DE PREPARACION LFS
+
+1. MANUAL BASE
+Linux From Scratch 13.1-systemd, edicion estable.
+https://www.linuxfromscratch.org/lfs/view/stable-systemd/
+
+2. FUENTES OFICIALES CONSULTADAS
+Erratas:
+https://www.linuxfromscratch.org/lfs/errata/stable-systemd/
+
+Avisos de seguridad:
+https://www.linuxfromscratch.org/advisories/
+
+3. CAPITULO 2 — PREPARACION DEL ANFITRION
+Sistema anfitrion Rocky Linux 10.2.
+El script version-check.sh termino con todas las comprobaciones OK.
+Se verificaron CPU, memoria, almacenamiento y montaje de LFS.
+Las evidencias completas estan en evidencias-capitulos-2-4.txt.
+
+4. CAPITULO 3 — PAQUETES Y PARCHES
+Lista de fuentes: /mnt/lfs/sources/wget-list-trabajo-final
+Lista de sumas: /mnt/lfs/sources/md5sums-trabajo-final
+La verificacion md5sum -c termino con codigo 0.
+Se conservaron las listas originales por separado.
+
+Nota: la coincidencia de sumas verifica los archivos frente a los
+valores registrados; no garantiza por si sola la compatibilidad de
+las instrucciones de compilacion de versiones actualizadas.
+
+5. CAPITULO 4 — PREPARATIVOS FINALES
+Usuario lfs creado.
+Variables LFS, LFS_TGT, LC_ALL, MAKEFLAGS y PATH verificadas.
+Umask 0022.
+Directorios y enlaces simbolicos principales comprobados.
+Montaje LFS en /mnt/lfs sobre ext4, con lectura y escritura.
+
+6. ESTADO
+No se han comenzado las compilaciones del sistema LFS.
+Antes de iniciar los capitulos de construccion, se deben contrastar
+las versiones actualizadas con sus instrucciones y avisos aplicables.
+
+Fecha de registro: 2026-12-02 19:54:05 -03
+
+Cantidad de entradas de las listas finales:
+   93 /mnt/lfs/sources/wget-list-trabajo-final
+   93 /mnt/lfs/sources/md5sums-trabajo-final
+  186 total
+
+Actualizacion final de OpenSSL
+Version seleccionada: 4.0.4
+SHA-256 oficial verificado: 88224ea8adb1e1802465e2c9095decc7ab8b44b55b9bcf734745bfc2acfa4cd2
+Se actualizaron las listas finales y el archivo de diferencias.
+Fecha: 2026-12-02 20:01:10 -03

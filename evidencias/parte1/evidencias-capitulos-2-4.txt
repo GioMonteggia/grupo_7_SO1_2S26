@@ -1,0 +1,212 @@
+=== FECHA ===
+mié 02 dic 2026 19:48:41 -03
+=== ROCKY LINUX ===
+Rocky Linux release 10.2 (Red Quartz)
+6.12.0-211.66.1.el10_2.x86_64
+=== CPU ===
+Architecture:                            x86_64
+CPU op-mode(s):                          32-bit, 64-bit
+Address sizes:                           39 bits physical, 48 bits virtual
+Byte Order:                              Little Endian
+CPU(s):                                  4
+On-line CPU(s) list:                     0-3
+Vendor ID:                               GenuineIntel
+Model name:                              11th Gen Intel(R) Core(TM) i7-1185G7 @ 3.00GHz
+BIOS Model name:                           CPU @ 0.0GHz
+BIOS CPU family:                         0
+CPU family:                              6
+Model:                                   140
+Thread(s) per core:                      1
+Core(s) per socket:                      4
+Socket(s):                               1
+Stepping:                                1
+BogoMIPS:                                5990,42
+Flags:                                   fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush mmx fxsr sse sse2 ht syscall nx rdtscp lm constant_tsc rep_good nopl xtopology nonstop_tsc cpuid tsc_known_freq pni pclmulqdq ssse3 fma cx16 pcid sse4_1 sse4_2 movbe popcnt aes xsave avx f16c rdrand hypervisor lahf_lm abm 3dnowprefetch ibrs_enhanced fsgsbase bmi1 avx2 bmi2 invpcid rdseed adx clflushopt sha_ni arat md_clear flush_l1d arch_capabilities
+Hypervisor vendor:                       KVM
+Virtualization type:                     full
+L1d cache:                               192 KiB (4 instances)
+L1i cache:                               128 KiB (4 instances)
+L2 cache:                                5 MiB (4 instances)
+L3 cache:                                48 MiB (4 instances)
+NUMA node(s):                            1
+NUMA node0 CPU(s):                       0-3
+Vulnerability Gather data sampling:      Not affected
+Vulnerability Indirect target selection: Mitigation; Aligned branch/return thunks
+Vulnerability Itlb multihit:             Not affected
+Vulnerability L1tf:                      Not affected
+Vulnerability Mds:                       Not affected
+Vulnerability Meltdown:                  Not affected
+Vulnerability Mmio stale data:           Not affected
+Vulnerability Old microcode:             Not affected
+Vulnerability Reg file data sampling:    Not affected
+Vulnerability Retbleed:                  Mitigation; Enhanced IBRS
+Vulnerability Spec rstack overflow:      Not affected
+Vulnerability Spec store bypass:         Vulnerable
+Vulnerability Spectre v1:                Mitigation; usercopy/swapgs barriers and __user pointer sanitization
+Vulnerability Spectre v2:                Mitigation; Enhanced / Automatic IBRS; PBRSB-eIBRS SW sequence; BHI SW loop, KVM SW loop
+Vulnerability Srbds:                     Not affected
+Vulnerability Tsa:                       Not affected
+Vulnerability Tsx async abort:           Not affected
+Vulnerability Vmscape:                   Not affected
+=== MEMORIA ===
+               total        used        free      shared  buff/cache   available
+Mem:            11Gi       589Mi       9,6Gi        16Mi       1,5Gi        10Gi
+Swap:          3,0Gi          0B       3,0Gi
+=== ALMACENAMIENTO ===
+S.ficheros     Tamaño Usados  Disp Uso% Montado en
+/dev/sda4         25G   2,9G   23G  12% /
+devtmpfs         5,7G      0  5,7G   0% /dev
+tmpfs            5,8G      0  5,8G   0% /dev/shm
+tmpfs            2,3G    17M  2,3G   1% /run
+/dev/sda2        2,0G   370M  1,6G  19% /boot
+/dev/sdb1         30G   916M   27G   4% /mnt/lfs
+tmpfs            1,0M      0  1,0M   0% /run/credentials/getty@tty1.service
+tmpfs            1,2G   4,0K  1,2G   1% /run/user/0
+tmpfs            1,0M      0  1,0M   0% /run/credentials/systemd-journald.service
+tmpfs            1,2G   4,0K  1,2G   1% /run/user/1001
+=== MONTAJE LFS ===
+TARGET   SOURCE    FSTYPE OPTIONS
+/mnt/lfs /dev/sdb1 ext4   rw,relatime,seclabel
+=== VERIFICACION DEL ANFITRION ===
+OK:    Coreutils 9.5    >= 8.1
+OK:    Bash      5.2.26 >= 3.2
+OK:    Binutils  2.41   >= 2.13.1
+OK:    Bison     3.8.2  >= 2.7
+OK:    Diffutils 3.10   >= 2.8.1
+OK:    Findutils 4.10.0 >= 4.2.31
+OK:    Gawk      5.3.0  >= 4.0.1
+OK:    GCC       14.3.1 >= 5.4
+OK:    GCC (C++) 14.3.1 >= 5.4
+OK:    Grep      3.11   >= 2.5.1a
+OK:    Gzip      1.13   >= 1.3.12
+OK:    M4        1.4.19 >= 1.4.10
+OK:    Make      4.4.1  >= 4.0
+OK:    Patch     2.7.6  >= 2.5.4
+OK:    Perl      5.40.2 >= 5.8.8
+OK:    Python    3.12.15 >= 3.4
+OK:    Sed       4.9    >= 4.1.5
+OK:    Tar       1.35   >= 1.22
+OK:    Texinfo   7.1    >= 5.0
+OK:    Xz        5.6.2  >= 5.0.0
+OK:    Linux Kernel 6.12.0 >= 5.10
+OK:    Linux Kernel supports UNIX 98 PTY
+Aliases:
+OK:    awk  is GNU
+OK:    yacc is Bison
+OK:    sh   is Bash
+Compiler check:
+OK:    g++ works
+OK: nproc reports 4 logical cores are available
+=== LISTAS DE FUENTES ===
+   93 /mnt/lfs/sources/wget-list-trabajo-final
+   93 /mnt/lfs/sources/md5sums-trabajo-final
+  186 total
+=== VERIFICACION DE SUMAS ===
+acl-2.4.0.tar.xz: La suma coincide
+attr-2.6.0.tar.gz: La suma coincide
+autoconf-2.73.tar.xz: La suma coincide
+automake-1.18.1.tar.xz: La suma coincide
+bash-5.3.tar.gz: La suma coincide
+bc-7.0.3.tar.xz: La suma coincide
+binutils-2.47.tar.xz: La suma coincide
+bison-3.8.2.tar.xz: La suma coincide
+bzip2-1.0.8.tar.gz: La suma coincide
+coreutils-9.11.tar.xz: La suma coincide
+dbus-1.16.4.tar.xz: La suma coincide
+dejagnu-1.6.3.tar.gz: La suma coincide
+diffutils-3.12.tar.xz: La suma coincide
+e2fsprogs-1.47.4.tar.gz: La suma coincide
+elfutils-0.195.tar.bz2: La suma coincide
+expat-2.11.0.tar.xz: La suma coincide
+expect5.45.4.tar.gz: La suma coincide
+file-5.48.tar.gz: La suma coincide
+findutils-4.11.0.tar.xz: La suma coincide
+flex-2.6.4.tar.gz: La suma coincide
+flit_core-4.0.2.tar.gz: La suma coincide
+gawk-5.4.1.tar.xz: La suma coincide
+gcc-16.2.0.tar.xz: La suma coincide
+gdbm-1.26.tar.gz: La suma coincide
+gettext-1.0.tar.xz: La suma coincide
+glibc-2.44.tar.xz: La suma coincide
+gmp-6.3.0.tar.xz: La suma coincide
+gperf-3.3.tar.gz: La suma coincide
+grep-3.12.tar.xz: La suma coincide
+groff-1.24.1.tar.gz: La suma coincide
+grub-2.14.tar.xz: La suma coincide
+gzip-1.14.tar.xz: La suma coincide
+iana-etc-20260805.tar.gz: La suma coincide
+inetutils-2.8.tar.gz: La suma coincide
+iproute2-7.1.0.tar.xz: La suma coincide
+jinja2-3.1.6.tar.gz: La suma coincide
+kbd-2.10.0.tar.xz: La suma coincide
+kmod-34.2.tar.xz: La suma coincide
+less-704.tar.gz: La suma coincide
+libcap-2.78.tar.xz: La suma coincide
+libffi-3.8.2.tar.gz: La suma coincide
+libpipeline-1.5.8.tar.gz: La suma coincide
+libtool-2.6.2.tar.xz: La suma coincide
+libxcrypt-4.5.2.tar.xz: La suma coincide
+linux-7.3.6.tar.xz: La suma coincide
+lz4-1.10.0.tar.gz: La suma coincide
+m4-1.4.21.tar.xz: La suma coincide
+make-4.4.1.tar.gz: La suma coincide
+man-db-2.13.1.tar.xz: La suma coincide
+man-pages-6.18.tar.xz: La suma coincide
+markupsafe-3.0.3.tar.gz: La suma coincide
+meson-1.12.0.tar.gz: La suma coincide
+mpc-1.4.1.tar.xz: La suma coincide
+mpdecimal-4.0.1.tar.gz: La suma coincide
+mpfr-4.2.2.tar.xz: La suma coincide
+ncurses-6.6.tar.gz: La suma coincide
+ninja-1.13.2.tar.gz: La suma coincide
+openssl-4.1.0.tar.gz: La suma coincide
+packaging-26.3.tar.gz: La suma coincide
+patch-2.8.1.tar.xz: La suma coincide
+pcre2-10.49.tar.bz2: La suma coincide
+perl-5.44.0.tar.xz: La suma coincide
+pkgconf-3.0.11.tar.xz: La suma coincide
+procps-ng-4.0.7.tar.xz: La suma coincide
+psmisc-23.7.tar.xz: La suma coincide
+Python-3.15.2.tar.xz: La suma coincide
+python-3.15.2-docs-html.tar.bz2: La suma coincide
+readline-8.3.tar.gz: La suma coincide
+sed-4.10.tar.xz: La suma coincide
+setuptools-84.0.0.tar.gz: La suma coincide
+shadow-4.20.4.tar.xz: La suma coincide
+sqlite-autoconf-3530400.tar.gz: La suma coincide
+sqlite-doc-3530400.zip: La suma coincide
+systemd-261.2.tar.gz: La suma coincide
+systemd-man-pages-261.2.tar.xz: La suma coincide
+tar-1.35.tar.xz: La suma coincide
+tcl8.6.18-src.tar.gz: La suma coincide
+tcl8.6.18-html.tar.gz: La suma coincide
+texinfo-7.3.tar.xz: La suma coincide
+tzdata2026c.tar.gz: La suma coincide
+util-linux-2.42.4.tar.xz: La suma coincide
+vim-9.2.1434.tar.gz: La suma coincide
+wheel-0.48.0.tar.gz: La suma coincide
+xz-5.8.4.tar.xz: La suma coincide
+zlib-1.4.tar.gz: La suma coincide
+zstd-1.5.7.tar.gz: La suma coincide
+bzip2-1.0.8-install_docs-1.patch: La suma coincide
+coreutils-9.11-i18n-1.patch: La suma coincide
+expect-5.45.4-gcc15-1.patch: La suma coincide
+glibc-2.44-upstream_fixes-5.patch: La suma coincide
+glibc-fhs-1.patch: La suma coincide
+kbd-2.10.0-backspace-1.patch: La suma coincide
+tar-1.35-acl_fix-1.patch: La suma coincide
+
+=== VERIFICACION FINAL DEL CAPITULO 4 ===
+mié 02 dic 2026 19:51:32 -03
+drwxr-xr-x 755 lfs:root /mnt/lfs/etc
+drwxr-xr-x 755 lfs:root /mnt/lfs/var
+drwxr-xr-x 755 lfs:root /mnt/lfs/usr
+drwxr-xr-x 755 lfs:root /mnt/lfs/usr/bin
+drwxr-xr-x 755 lfs:root /mnt/lfs/usr/lib
+drwxr-xr-x 755 lfs:root /mnt/lfs/usr/sbin
+drwxr-xr-x 755 lfs:root /mnt/lfs/tools
+drwxr-xr-x 755 lfs:root /mnt/lfs/lib64
+lrwxrwxrwx. 1 root root 7 dic  2 14:05 /mnt/lfs/bin -> usr/bin
+lrwxrwxrwx. 1 root root 7 dic  2 14:05 /mnt/lfs/lib -> usr/lib
+lrwxrwxrwx. 1 root root 8 dic  2 14:05 /mnt/lfs/sbin -> usr/sbin
+Correcto: /mnt/lfs/usr/lib64 no existe
